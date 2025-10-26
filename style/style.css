@@ -1,0 +1,329 @@
+/* start home body*/
+
+body{
+	background-image: url(../1.jpg);
+	background-size:100% 1000px ;
+    margin:0;
+	padding:0;
+	background-repeat:no-repeat;
+	background-attachment: fixed;
+}
+/* end home body */
+
+/* start header home*/
+#home-nav{
+	width:100%;
+	height:260px;
+	background-color: rgba(0,0,0,0.6);
+	box-sizing:border-box;
+	float:left;
+}
+	
+#wellcome{
+	margin-top:30px;
+	text-align:center;
+	color:white;
+	font-size:70px;
+	margin:0;
+	padding:0;
+	margin-top:30px;
+}
+#home-table{
+	width:800px;
+	height:70px;
+	box-sizing:border-box;
+}	
+#home-menu{
+	width:20%;
+	border-style:solid;
+	border-color:white;
+	border-width:3px;
+	font-size:25px;
+	color:white;
+	font-weight:bold;
+	text-align:center;
+	
+}
+#menu-a{
+	text-decoration:none;
+	color:white;
+}
+
+#menu-a:hover{
+	color:red;
+	transition:1s;
+}
+#home-menu:hover{
+	background-color:white;
+	transition:1s;
+	border-radius:0px 20px 0px 20px;
+	
+	
+}
+/* end header home*/
+/* start home section*/
+
+
+section{
+	width:870px;
+	height:659px;
+	box-sizing:border-box;
+	background-image:url(../2.png);
+	float:right;
+}
+#brand-logo{
+	width:250px;
+	height:250px;
+	border-width:8px;
+	border-color:white;
+	border-style:solid;
+	margin-top:170px;
+	margin-left:300px;
+
+	
+
+}
+#B{
+	font-size:250px;
+	color:white;
+	
+	margin:0;
+	padding:0;
+	font-weight: bold;
+	margin-top:-25px;
+	margin-right: -10px;
+	font-family:script mt;
+}
+#address{
+	font-size:60px;
+	color:white;
+	margin-top: 20px;
+margin-left:280px;
+}
+	
+
+
+/* end home section*/
+
+/*start login coding*/
+
+#domain{
+	margin-top:30px;
+	text-align:center;
+	color:white;
+	font-size:70px;
+	margin:0;
+	padding:0;
+	margin-top:30px;
+}
+/*login section coding*/
+
+#login-section{width:870px;
+	height:659px;
+	box-sizing:border-box;
+	background-image:url(../2.png);
+	float:right;
+	
+}
+
+fieldset{
+	width:350px;
+	height:260px;
+	border-color:white;
+	border-width:4px;
+	border-style:solid;
+	margin-left:420px;
+	margin-top:100px;
+	font-size:25px;
+	color:white;
+	font-weight:bold;	
+}
+}
+	
+	
+#login{font-size:30px;
+	color:white;
+	font-weight:bold;	
+}
+
+#LOGIN-input{
+	background-color:inherit;
+	border-width:2px;
+	border-color:white;
+	border-style:solid;
+	width:350px;
+	height:30px;
+	color:white;
+	font-size:15x;
+	margin:15px;
+
+}
+#submit{	
+		background-color:inherit;
+	border-width:2px;
+	border-color:white;
+	border-style:solid;
+	width:70px;
+	height:35px;
+	color:white;
+	font-size:20x;
+	float:right;
+	margin-right:16px;
+	margin-top:5px;
+
+}
+/*end login fieldset coding*/
+/*start product section coding*/
+#products{
+	float:left;
+	width:100%;
+	height:550px;
+	box-sizing:border-box;
+	background-color:rgba(255,255,255,0.5)
+}
+
+
+.add{
+	width: 2000px;
+	height: 200px;
+	border-width: 1px;
+	border:none;
+	border-color: black;
+	border-style: solid;
+	position: relative;
+	margin-top: 30px;
+	animation-name:a;
+	animation-duration:13s ;
+	animation-iteration-count: infinite;
+	
+}
+@keyframes a{
+	0%{top:0;left: 0;}
+	100%{top:0;left: -960px;}
+}
+.add:hover{
+	animation-play-state:paused ;
+}
+
+
+#ad{
+	width: 1000px;
+	height: 250px;
+	overflow:hidden;
+
+
+}
+#search{
+	width: 700px;
+	height: 50px;
+	margin-top: 100px;
+	font-size: 30px;
+	border:none;
+}
+#pic{
+	height: 200px;
+	width: 400px;
+	float: left;
+	filter: grayscale(100%);
+}
+#pic:hover{
+	filter: none;
+}
+/*product section coding end*/
+/*product footer coding start*/
+footer{
+	
+	width:100%;
+	height:1000px;
+	background-color: rgba(0,0,0,0.6);
+	box-sizing:border-box;
+	float:left;
+
+}
+.prod{
+	width: 300px;
+	height: 380px;
+	border-color: white;
+	border-style: solid;
+	border-width: 2px;
+	float: left;
+	margin-top: 60px;
+	margin-left: 60px;
+}
+#prod-pic{
+	width: 300px;
+	height: 300px;
+}
+.p-price{
+	color: white;
+	font-size: 30px;
+	margin:0;
+	padding: 0;
+	margin-left: 10px;
+
+}
+
+#shop{
+	float: right;
+	font-size: 30px;
+	margin: 0;
+	padding: 0;
+	margin-top: -70px;
+	color: white;
+	margin-right: 10px;
+	}
+	.end{
+		width: 100%;
+		height: 200px;
+		float: left;
+		background-color: black;
+		margin-top: 100px;
+	}
+	#end-table{
+		width: 100%;
+		height: 200px;
+	}
+	.e{
+		width: 30%;
+		height: 190px;
+		
+		margin: 0;
+		padding: 0;
+	}
+	address{
+		color: white;
+		font-size: 20px;
+		margin: 0;
+		padding: 0;
+		margin-top: -80px;
+		margin-left: 20px;
+	}
+	.abou{
+		color: white;
+		margin: 0;
+		padding: 0;
+		margin-top: 30px;
+	}
+	#about-u{
+		color: white;
+		margin: 0;
+		padding: 0;
+		
+	}
+	h1{
+		color: white;
+		margin: 0;
+		padding: 0;
+		float: left;
+		margin: 10px;
+		font-size: 30px;
+		font-family:Segoe Print;
+	}
+	h2{
+		color: white;
+		margin: 0;
+		padding: 0;
+		font-size: 40px;
+		text-align: center;
+
+	}
